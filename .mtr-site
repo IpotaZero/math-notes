@@ -20,11 +20,15 @@ category/#2.html
 category/#3.html
 category/#4.html
 category/#5.html
+category/#6.html
+category/#7.html
 closure-operator/位相的閉包作用素.html
 closure-operator/関係が定める反変順序随伴.html
+closure-operator/順序随伴について.html
 closure-operator/二項関係全体の成す束と閉包系.html
 closure-operator/反変順序随伴と閉元の対応.html
 closure-operator/閉包作用素と閉包系.html
+closure-operator/有限的な閉包作用素.html
 field/#0.html
 field/#0-exercise.html
 field/#1.html
@@ -36,9 +40,11 @@ lattice/可補束及びBoole代数について.html
 lattice/完備結び素元とBirkhoff双対.html
 lattice/完備束の生成と根的について.html
 lattice/順序と束の基本.html
+lattice/束のソークルとラジカル.html
 lattice/束の既約元に関する定理まとめ.html
 lattice/束の素元と既約元と原子元と直既約元とコンパクト元.html
 lattice/代数的束について.html
+lattice/代数的束の表現.html
 lattice/直和分解と互いに素.html
 lattice/透視関係.html
 lattice/半順序集合のイデアル・フィルターについて.html
