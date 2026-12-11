@@ -30,7 +30,7 @@ lattice/束の素元と既約元と原子元と直既約元とコンパクト元
 lattice/束の半単純元と根基.html
 lattice/代数的束について.html
 lattice/代数的束の表現.html
-lattice/直和分解と互いに素.html
+lattice/直和分解と独立.html
 lattice/透視関係.html
 lattice/半順序集合のイデアル・フィルターについて.html
 lattice/半順序集合の高さと幅と階数.html
@@ -61,6 +61,7 @@ module-and-ordered-set/#7-2「局所的な直和因子と交換性」.html
 module-and-ordered-set/#7「順序随伴とKrull-Schmidtの定理」.html
 module-and-ordered-set/#11-1「一様かつ空洞な束の自己準同型」.html
 module-and-ordered-set/#11-2「一様かつ空洞な束の局所性」.html
+module-and-ordered-set/#11-3「無限個の成分の弱Krull-Schmidtの定理」.html
 module-and-ordered-set/#11「有界モジュラー束と弱Krull-Schmidtの定理」.html
 module-and-ordered-set/束と加群#0.html
 module-and-ordered-set/束と加群#1.html
